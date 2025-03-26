@@ -1,4 +1,4 @@
-This program is a quiz based on Kiribati Islands
+This program is a quiz based on 
 
 
 
