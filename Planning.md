@@ -7,3 +7,8 @@ Lists
 Loops
 
 Booleans
+
+Variables
+
+Strings
+
