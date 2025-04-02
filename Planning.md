@@ -24,4 +24,4 @@ Q.4. What colour are they? (Multi-choice)
 
 Q.5. What types of food do they eat? (Multi-choice)
 
-Q.6. Which of the following is a characteristic behavior of Dusky Dolphins?
+Q.6. Which of the following is a characteristic behavior of Dusky Dolphins? (Multi-choice)
